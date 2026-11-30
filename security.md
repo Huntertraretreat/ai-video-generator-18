@@ -23,7 +23,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/U4TYTyJzFVp3tZ60k">
+  <a href="https://share.google/Si8Y5tr4jMYpD9Kvk">
     <img src="https://img.shields.io/badge/DOWNLOAD-8E44AD?style=for-the-badge&logo=github&labelColor=1A1A1A&color=8E44AD" alt="Download" />
   </a>
 </div>
@@ -276,7 +276,7 @@ Yes, this is a community-focused project and is completely free of any hidden fe
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/U4TYTyJzFVp3tZ60k">
+  <a href="https://share.google/Si8Y5tr4jMYpD9Kvk">
     <img src="https://img.shields.io/badge/TRY_NOW-8E44AD?style=for-the-badge&logo=github&labelColor=1A1A1A&color=8E44AD" alt="Download" />
   </a>
 </div>
